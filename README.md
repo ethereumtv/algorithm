@@ -1,8 +1,13 @@
 # Ethereum TV Algorithm
 
-The recommendation algorithm behind [Ethereum TV](https://ethereumtv.co/), open sourced.
+How [Ethereum TV](https://ethereumtv.co/) ranks recordings and speakers.
 
-Every talk page on Ethereum TV shows a set of related talks. This repository is the scoring model that chooses and orders them: the reasoning behind it, the exact maths, and a reference implementation you can run and adapt. It is built for a searchable archive of conference talks, but the approach carries over to any catalog where items share structured signals (tags, authors, events) and carry engagement data (views, likes).
+- [Related content](#related-content) orders the recordings suggested on a talk page.
+- [Speaker ranking v1](speaker-ranking/README.md) explains “Most relevant” in the speaker directory when you choose a topic. It includes a [runnable example](speaker-ranking/example.sql).
+
+## Related content
+
+Every talk page on Ethereum TV shows a set of related talks. This section explains how the model orders them and includes a reference implementation you can run and adapt. It is built for a searchable archive of conference talks, but the approach carries over to any catalog where items share structured signals (tags, authors, events) and carry engagement data (views, likes).
 
 **Model, not plumbing.** The ranking rules here are the ones Ethereum TV runs in production, weight for weight. What is not here is the operational code around them: how Ethereum TV schedules the rebuild, splits it into small steps so the database stays responsive, and fills in new talks between rebuilds. The reference version does the same ranking in one function call.
 

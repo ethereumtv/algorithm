@@ -1,5 +1,11 @@
 # Changelog
 
+## Speaker ranking v1 (2026-12-14)
+
+- Added the [single-topic speaker directory rule](speaker-ranking/README.md),
+  worked examples and a [PostgreSQL check](speaker-ranking/example.sql).
+  Speaker ranking has its own version history. Related content stays at v1.4.
+
 ## v1.4 (2026-10-28)
 
 The scoring formula and every weight are unchanged. What changes is who gets
