@@ -1,5 +1,12 @@
 # Changelog
 
+## Start here v1 (2026-12-23)
+
+- Added [how Ethereum TV chooses the recordings under Start here](start-here/README.md),
+  with a real example, the podcast query and a
+  [PostgreSQL check](start-here/example.sql). Related content stays at v1.4 and
+  speaker ranking at v1.
+
 ## Speaker ranking v1 (2026-12-14)
 
 - Added the [single-topic speaker directory rule](speaker-ranking/README.md),
