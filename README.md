@@ -4,6 +4,7 @@ How [Ethereum TV](https://ethereumtv.co/) ranks recordings and speakers.
 
 - [Related content](#related-content) orders the recordings suggested on a talk page.
 - [Speaker ranking v1](speaker-ranking/README.md) explains “Most relevant” in the speaker directory when you choose a topic. It includes a [runnable example](speaker-ranking/example.sql).
+- [Start here](start-here/README.md) explains the recordings that open podcast, speaker, event and community pages. It includes a [runnable example](start-here/example.sql) for podcasts.
 
 ## Related content
 
